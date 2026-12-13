@@ -1,0 +1,1 @@
+CREATE DATABASE walmart_source;
